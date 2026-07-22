@@ -1,0 +1,24 @@
+# Dados (baixados/gerados localmente, não versionados)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Segredos
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Node / Next.js (dashboard, Fase 5)
+node_modules/
+.next/
+out/
+
+# Editor / SO
+.vscode/
+.DS_Store
